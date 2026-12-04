@@ -4,7 +4,7 @@ second_title: "Aspose.CSS for .NET API Reference"
 description: "Creates a licence object; call License.SetLicense or License.SetLicense on it."
 type: "docs"
 weight: 10
-url: "/net/aspose.css.licensing/license/license/"
+url: "/net/aspose.css/license/license/"
 ---
 ## License constructor
 
@@ -19,5 +19,5 @@ public License()
 ### See Also
 
 * class [License](../)
-* namespace [Aspose.Css.Licensing](../../)
+* namespace [Aspose.Css](../../)
 * assembly [Aspose.CSS](../../../)

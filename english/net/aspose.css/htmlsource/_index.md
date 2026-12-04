@@ -3,7 +3,7 @@ title: "HtmlSource Class"
 second_title: "Aspose.CSS for .NET API Reference"
 description: "Where the HTML comes from. A path's directory becomes an allowed file root; string and stream bases are absolute http(s) or file URIs, or about:blank."
 type: "docs"
-weight: 120
+weight: 130
 url: "/net/aspose.css/htmlsource/"
 ---
 ## HtmlSource class

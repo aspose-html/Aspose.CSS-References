@@ -3,7 +3,7 @@ title: "FontData Class"
 second_title: "Aspose.CSS for .NET API Reference"
 description: "Font bytes supplied by IFontProvider."
 type: "docs"
-weight: 100
+weight: 110
 url: "/net/aspose.css/fontdata/"
 ---
 ## FontData class

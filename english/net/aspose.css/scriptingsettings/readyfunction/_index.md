@@ -1,7 +1,7 @@
 ---
 title: "ScriptingSettings.ReadyFunction"
 second_title: "Aspose.CSS for .NET API Reference"
-description: "A document function that must return true before rendering. Default null. Without a script host it is never reached: a non-null value fails with ReadinessNotReached."
+description: "A document function that must return true before rendering. Default null. A value that is not reached within the budget fails with ReadinessNotReached."
 type: "docs"
 weight: 70
 url: "/net/aspose.css/scriptingsettings/readyfunction/"
@@ -10,7 +10,7 @@ url: "/net/aspose.css/scriptingsettings/readyfunction/"
 
 ## ReadyFunction {#readyfunction}
 
-A document function that must return true before rendering. Default null. Without a script host it is never reached: a non-null value fails with ReadinessNotReached.
+A document function that must return true before rendering. Default null. A value that is not reached within the budget fails with ReadinessNotReached.
 
 ```csharp
 public string? ReadyFunction { get; set; }

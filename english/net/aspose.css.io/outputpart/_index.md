@@ -19,9 +19,9 @@ public sealed class OutputPart
 | Name | Description |
 | --- | --- |
 | [Index](index/#index) { get; } | The zero-based output sequence number. |
-| [MediaType](mediatype/#mediatype) { get; } | application/pdf or image/png. |
+| [MediaType](mediatype/#mediatype) { get; } | application/pdf, image/png, image/jpeg or image/webp. |
 | [PageIndex](pageindex/#pageindex) { get; } | The zero-based page this part shows, for page images. |
-| [SuggestedName](suggestedname/#suggestedname) { get; } | A file name, e.g. page-1.png. |
+| [SuggestedName](suggestedname/#suggestedname) { get; } | A file name, e.g. page-1.png, page-1.jpg or image.webp. |
 
 ### See Also
 

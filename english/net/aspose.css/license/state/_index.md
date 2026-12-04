@@ -4,7 +4,7 @@ second_title: "Aspose.CSS for .NET API Reference"
 description: "The state of this process; reads ASPOSE_CSS_LICENSE first when no licence was set."
 type: "docs"
 weight: 30
-url: "/net/aspose.css.licensing/license/state/"
+url: "/net/aspose.css/license/state/"
 ---
 ## License.State property
 
@@ -23,5 +23,5 @@ public static LicenseState State { get; }
 ### See Also
 
 * class [License](../)
-* namespace [Aspose.Css.Licensing](../../)
+* namespace [Aspose.Css](../../)
 * assembly [Aspose.CSS](../../../)

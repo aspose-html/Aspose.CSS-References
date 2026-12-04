@@ -3,7 +3,7 @@ title: "RenderDocument Class"
 second_title: "Aspose.CSS for .NET API Reference"
 description: "A document loaded once and saved any number of times, each save with its own media and page options. Saves use the configuration captured at RenderDocument.Load; a save whose options carry a configuration is rejected. Saves are serialised per document."
 type: "docs"
-weight: 160
+weight: 190
 url: "/net/aspose.css/renderdocument/"
 ---
 ## RenderDocument class

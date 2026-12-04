@@ -3,8 +3,8 @@ title: "LicenseState Enum"
 second_title: "Aspose.CSS for .NET API Reference"
 description: "Whether this process runs under a verified licence or in evaluation mode."
 type: "docs"
-weight: 30
-url: "/net/aspose.css.licensing/licensestate/"
+weight: 170
+url: "/net/aspose.css/licensestate/"
 ---
 ## LicenseState enum
 
@@ -23,5 +23,5 @@ public enum LicenseState
 
 ### See Also
 
-* namespace [Aspose.Css.Licensing](../)
+* namespace [Aspose.Css](../)
 * assembly [Aspose.CSS](../../)

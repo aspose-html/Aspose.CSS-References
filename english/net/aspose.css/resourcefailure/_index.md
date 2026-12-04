@@ -3,7 +3,7 @@ title: "ResourceFailure Class"
 second_title: "Aspose.CSS for .NET API Reference"
 description: "One failed or denied resource."
 type: "docs"
-weight: 170
+weight: 200
 url: "/net/aspose.css/resourcefailure/"
 ---
 ## ResourceFailure class

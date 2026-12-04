@@ -1,7 +1,7 @@
 ---
 title: "OutputPart.MediaType"
 second_title: "Aspose.CSS for .NET API Reference"
-description: "application/pdf or image/png."
+description: "application/pdf, image/png, image/jpeg or image/webp."
 type: "docs"
 weight: 20
 url: "/net/aspose.css.io/outputpart/mediatype/"
@@ -10,7 +10,7 @@ url: "/net/aspose.css.io/outputpart/mediatype/"
 
 ## MediaType {#mediatype}
 
-application/pdf or image/png.
+application/pdf, image/png, image/jpeg or image/webp.
 
 ```csharp
 public string MediaType { get; }

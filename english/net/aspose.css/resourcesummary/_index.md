@@ -3,7 +3,7 @@ title: "ResourceSummary Class"
 second_title: "Aspose.CSS for .NET API Reference"
 description: "Resource outcomes. Missing (Failed) and blocked (Denied) stay distinct."
 type: "docs"
-weight: 190
+weight: 220
 url: "/net/aspose.css/resourcesummary/"
 ---
 ## ResourceSummary class

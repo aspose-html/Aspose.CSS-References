@@ -3,7 +3,7 @@ title: "ICancellationSignal Interface"
 second_title: "Aspose.CSS for .NET API Reference"
 description: "A cooperative cancellation request, polled by the conversion."
 type: "docs"
-weight: 130
+weight: 140
 url: "/net/aspose.css/icancellationsignal/"
 ---
 ## ICancellationSignal interface

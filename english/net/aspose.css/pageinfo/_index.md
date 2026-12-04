@@ -3,7 +3,7 @@ title: "PageInfo Class"
 second_title: "Aspose.CSS for .NET API Reference"
 description: "One page written."
 type: "docs"
-weight: 150
+weight: 180
 url: "/net/aspose.css/pageinfo/"
 ---
 ## PageInfo class

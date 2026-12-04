@@ -32,8 +32,8 @@ public sealed class ConversionLimits
 | [MaxDecodedResourceBytes](maxdecodedresourcebytes/#maxdecodedresourcebytes) { get; set; } | Decoded bytes of one resource. Default 32 MiB. |
 | [MaxDiagnostics](maxdiagnostics/#maxdiagnostics) { get; set; } | Diagnostics kept; more are counted as truncated. Default 10,000. |
 | [MaxEncodedResourceBytes](maxencodedresourcebytes/#maxencodedresourcebytes) { get; set; } | Encoded bytes of one resource. Default 16 MiB. |
-| [MaxFonts](maxfonts/#maxfonts) { get; set; } | Distinct faces loaded. Default 256. |
-| [MaxImagePixels](maximagepixels/#maximagepixels) { get; set; } | Pixels of one image or one output raster. Default 64,000,000. |
+| [MaxFonts](maxfonts/#maxfonts) { get; set; } | Distinct faces a conversion opens to measure or draw text; configured font files that are never opened do not count. Default 256. |
+| [MaxImagePixels](maximagepixels/#maximagepixels) { get; set; } | Pixels of one image or one output raster. Default 64,000,000: an ImageMode.FullContent PNG at a 1280 px viewport stops at about 50,000 px tall. Past it the save fails with LimitExceeded; raise this value, or save with ImageMode.PrintPages for one image per page. |
 | [MaxImportDepth](maximportdepth/#maximportdepth) { get; set; } | Nested @import depth. Default 32. |
 | [MaxInputBytes](maxinputbytes/#maxinputbytes) { get; set; } | Input bytes (string input counted as UTF-8). Default 16 MiB. |
 | [MaxLayoutDepth](maxlayoutdepth/#maxlayoutdepth) { get; set; } | Layout nesting depth. Default 480. |

@@ -18,7 +18,7 @@ public sealed class Diagnostic
 
 | Name | Description |
 | --- | --- |
-| [Code](code/#code) { get; } | The stable code, e.g. Drop, ResourceMissing, ResourceDenied, ScriptNotRun, PageClipped, PageScaled, PageOversize, FontFallback, TempCleanupFailed. |
+| [Code](code/#code) { get; } | The stable code, e.g. Drop, ResourceMissing, ResourceDenied, ScriptsDisabled, ScriptError, ScriptLimitExceeded, PageClipped, PageScaled, PageOversize, FontFallback, TempCleanupFailed. |
 | [Column](column/#column) { get; } | The column, when known. Not filled in this version. |
 | [ElementId](elementid/#elementid) { get; } | The element id, when known. Not filled in this version. |
 | [Line](line/#line) { get; } | The line, when known. Not filled in this version. |

@@ -3,8 +3,8 @@ title: "EvaluationLimitException Class"
 second_title: "Aspose.CSS for .NET API Reference"
 description: "Thrown in evaluation mode when the process passes the document cap or a document passes a size ceiling. The first line of the message is the sentence the README gives for the cap."
 type: "docs"
-weight: 10
-url: "/net/aspose.css.licensing/evaluationlimitexception/"
+weight: 100
+url: "/net/aspose.css/evaluationlimitexception/"
 ---
 ## EvaluationLimitException class
 
@@ -26,5 +26,5 @@ A process under a verified licence ([LicenseState.Licensed](../licensestate/#lic
 
 ### See Also
 
-* namespace [Aspose.Css.Licensing](../)
+* namespace [Aspose.Css](../)
 * assembly [Aspose.CSS](../../)

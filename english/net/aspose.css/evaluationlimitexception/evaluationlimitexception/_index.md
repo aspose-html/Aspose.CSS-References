@@ -4,7 +4,7 @@ second_title: "Aspose.CSS for .NET API Reference"
 description: "Creates the exception with the message that names the limit passed."
 type: "docs"
 weight: 10
-url: "/net/aspose.css.licensing/evaluationlimitexception/evaluationlimitexception/"
+url: "/net/aspose.css/evaluationlimitexception/evaluationlimitexception/"
 ---
 ## EvaluationLimitException constructor
 
@@ -23,5 +23,5 @@ public EvaluationLimitException(string message)
 ### See Also
 
 * class [EvaluationLimitException](../)
-* namespace [Aspose.Css.Licensing](../../)
+* namespace [Aspose.Css](../../)
 * assembly [Aspose.CSS](../../../)

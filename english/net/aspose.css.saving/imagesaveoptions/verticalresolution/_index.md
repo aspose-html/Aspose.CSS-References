@@ -3,7 +3,7 @@ title: "ImageSaveOptions.VerticalResolution"
 second_title: "Aspose.CSS for .NET API Reference"
 description: "Vertical pixel density, dots per inch. Default 96."
 type: "docs"
-weight: 50
+weight: 60
 url: "/net/aspose.css.saving/imagesaveoptions/verticalresolution/"
 ---
 ## ImageSaveOptions.VerticalResolution property

@@ -17,6 +17,5 @@ keywords: "Aspose.CSS, CSS, HTML, PDF, PNG, conversion, layout, .NET, C#, API Re
 | [Aspose.Css.Diagnostics](aspose.css.diagnostics/) | Diagnostics reported during a conversion. |
 | [Aspose.Css.Drawing](aspose.css.drawing/) | Lengths, margins and page sizes. |
 | [Aspose.Css.IO](aspose.css.io/) | Writing conversion output to streams. |
-| [Aspose.Css.Licensing](aspose.css.licensing/) | Applying a license and reading its state. |
 | [Aspose.Css.Net](aspose.css.net/) | Loading external resources such as stylesheets, images and fonts. |
 | [Aspose.Css.Saving](aspose.css.saving/) | Output formats and their save options. |

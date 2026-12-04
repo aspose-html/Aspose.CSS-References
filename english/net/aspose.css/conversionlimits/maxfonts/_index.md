@@ -1,7 +1,7 @@
 ---
 title: "ConversionLimits.MaxFonts"
 second_title: "Aspose.CSS for .NET API Reference"
-description: "Distinct faces loaded. Default 256."
+description: "Distinct faces a conversion opens to measure or draw text; configured font files that are never opened do not count. Default 256."
 type: "docs"
 weight: 100
 url: "/net/aspose.css/conversionlimits/maxfonts/"
@@ -10,7 +10,7 @@ url: "/net/aspose.css/conversionlimits/maxfonts/"
 
 ## MaxFonts {#maxfonts}
 
-Distinct faces loaded. Default 256.
+Distinct faces a conversion opens to measure or draw text; configured font files that are never opened do not count. Default 256.
 
 ```csharp
 public int MaxFonts { get; set; }

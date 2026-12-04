@@ -3,7 +3,7 @@ title: "Aspose.Css.Net"
 second_title: "Aspose.CSS for .NET API Reference"
 description: "Loading external resources such as stylesheets, images and fonts."
 type: "docs"
-weight: 60
+weight: 50
 url: "/net/aspose.css.net/"
 ---
 ## Classes

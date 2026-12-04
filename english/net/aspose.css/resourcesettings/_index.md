@@ -3,7 +3,7 @@ title: "ResourceSettings Class"
 second_title: "Aspose.CSS for .NET API Reference"
 description: "Resource policy: network, a caller loader, allowed origins and file roots, headers."
 type: "docs"
-weight: 180
+weight: 210
 url: "/net/aspose.css/resourcesettings/"
 ---
 ## ResourceSettings class

@@ -1,7 +1,7 @@
 ---
 title: "ImageSaveOptions.Format"
 second_title: "Aspose.CSS for .NET API Reference"
-description: "The codec. Default Png, the only one."
+description: "The codec. Default Png. Jpeg has no alpha: transparent pixels are composited onto white; Png and Webp keep alpha. Page files are named .png, .jpg or .webp."
 type: "docs"
 weight: 10
 url: "/net/aspose.css.saving/imagesaveoptions/format/"
@@ -10,7 +10,7 @@ url: "/net/aspose.css.saving/imagesaveoptions/format/"
 
 ## Format {#format}
 
-The codec. Default Png, the only one.
+The codec. Default Png. Jpeg has no alpha: transparent pixels are composited onto white; Png and Webp keep alpha. Page files are named .png, .jpg or .webp.
 
 ```csharp
 public ImageFormat Format { get; set; }

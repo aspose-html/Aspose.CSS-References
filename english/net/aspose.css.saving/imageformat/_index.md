@@ -18,7 +18,9 @@ public enum ImageFormat
 
 | Name | Value | Description |
 | --- | --- | --- |
-| Png {#png} | `0` | PNG. |
+| Png {#png} | `0` | PNG, lossless, with alpha. |
+| Jpeg {#jpeg} | `1` | JPEG at [ImageSaveOptions.Quality](../imagesaveoptions/quality/#quality); no alpha, transparent pixels are composited onto white. |
+| Webp {#webp} | `2` | WebP with alpha: lossless at [ImageSaveOptions.Quality](../imagesaveoptions/quality/#quality) 100, lossy below it. |
 
 ### See Also
 

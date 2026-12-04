@@ -3,7 +3,7 @@ title: "IFontProvider Interface"
 second_title: "Aspose.CSS for .NET API Reference"
 description: "Supplies font bytes, not host metrics."
 type: "docs"
-weight: 140
+weight: 150
 url: "/net/aspose.css/ifontprovider/"
 ---
 ## IFontProvider interface
