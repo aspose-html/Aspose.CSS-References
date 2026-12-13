@@ -18,7 +18,7 @@ public static LicenseState State { get; }
 
 ### Property Value
 
-[LicenseState](../../licensestate/): [LicenseState.Licensed](../../licensestate/#licensed) when the accepted licence verifies now, else [LicenseState.Evaluation](../../licensestate/#evaluation).
+[LicenseState](../../licensestate/): [LicenseState.Licensed](../../licensestate/#licensed) when the accepted licence verifies now, or else the metered keys set with [Metered.SetMeteredKey](../../metered/setmeteredkey/#setmeteredkey_string_string) hold a paid subscription for this product now; else [LicenseState.Evaluation](../../licensestate/#evaluation).
 
 ### See Also
 

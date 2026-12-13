@@ -1,7 +1,7 @@
 ---
 title: "ConversionLimits.TotalMilliseconds"
 second_title: "Aspose.CSS for .NET API Reference"
-description: "Whole conversion, ms. Default 60,000."
+description: "Whole conversion, ms. Default 600,000."
 type: "docs"
 weight: 240
 url: "/net/aspose.css/conversionlimits/totalmilliseconds/"
@@ -10,7 +10,7 @@ url: "/net/aspose.css/conversionlimits/totalmilliseconds/"
 
 ## TotalMilliseconds {#totalmilliseconds}
 
-Whole conversion, ms. Default 60,000.
+Whole conversion, ms. Default 600,000.
 
 ```csharp
 public int TotalMilliseconds { get; set; }

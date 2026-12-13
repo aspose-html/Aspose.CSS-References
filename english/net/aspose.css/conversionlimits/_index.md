@@ -46,7 +46,7 @@ public sealed class ConversionLimits
 | [MaxResourceTasks](maxresourcetasks/#maxresourcetasks) { get; set; } | Resource requests per conversion. Default 1000. |
 | [PreparationMilliseconds](preparationmilliseconds/#preparationmilliseconds) { get; set; } | Time spent fetching resources, ms. Default 30,000. Styling and layout count only toward [ConversionLimits.TotalMilliseconds](totalmilliseconds/#totalmilliseconds). |
 | [ReadIdleMilliseconds](readidlemilliseconds/#readidlemilliseconds) { get; set; } | Idle read, ms. Default 10,000. |
-| [TotalMilliseconds](totalmilliseconds/#totalmilliseconds) { get; set; } | Whole conversion, ms. Default 60,000. |
+| [TotalMilliseconds](totalmilliseconds/#totalmilliseconds) { get; set; } | Whole conversion, ms. Default 600,000. |
 
 ### See Also
 
