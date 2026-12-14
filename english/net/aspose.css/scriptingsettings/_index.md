@@ -3,7 +3,7 @@ title: "ScriptingSettings Class"
 second_title: "Aspose.CSS for .NET API Reference"
 description: "Script settings. Scripts run only when ScriptingSettings.Enabled is set; the default runs none."
 type: "docs"
-weight: 230
+weight: 240
 url: "/net/aspose.css/scriptingsettings/"
 ---
 ## ScriptingSettings class

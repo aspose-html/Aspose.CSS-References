@@ -1,14 +1,14 @@
 ---
 title: "ConversionException Class"
 second_title: "Aspose.CSS for .NET API Reference"
-description: "A fatal conversion failure. Match on ConversionException.Code: InvalidInput, RootLoadFailed, NoFonts, UnsupportedCapability, LimitExceeded, ReadinessNotReached, PaintRefused, LayoutAborted, EvaluationLimit, OutputFailed, InternalError (an engine fault, the original exception as the inner one)."
+description: "A fatal conversion failure. Match on ConversionException.Code: InvalidInput, RootLoadFailed, NoFonts, UnsupportedCapability, LimitExceeded, ReadinessNotReached, PaintRefused, LayoutAborted, EvaluationLimit, OutputFailed, InternalError (an engine fault). The message is plain text ending in a code CSS-<Code>-nnnn that Aspose support maps to its own notes."
 type: "docs"
 weight: 40
 url: "/net/aspose.css/conversionexception/"
 ---
 ## ConversionException class
 
-A fatal conversion failure. Match on [ConversionException.Code](code/#code): InvalidInput, RootLoadFailed, NoFonts, UnsupportedCapability, LimitExceeded, ReadinessNotReached, PaintRefused, LayoutAborted, EvaluationLimit, OutputFailed, InternalError (an engine fault, the original exception as the inner one).
+A fatal conversion failure. Match on [ConversionException.Code](code/#code): InvalidInput, RootLoadFailed, NoFonts, UnsupportedCapability, LimitExceeded, ReadinessNotReached, PaintRefused, LayoutAborted, EvaluationLimit, OutputFailed, InternalError (an engine fault). The message is plain text ending in a code CSS-&lt;Code&gt;-nnnn that Aspose support maps to its own notes.
 
 ```csharp
 public class ConversionException : Exception
