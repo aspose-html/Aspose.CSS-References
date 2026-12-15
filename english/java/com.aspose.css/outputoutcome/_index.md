@@ -3,7 +3,7 @@ title: "OutputOutcome Enum"
 second_title: "Aspose.CSS for Java API Reference"
 description: "How a part's output ended."
 type: "docs"
-weight: 300
+weight: 310
 url: "/java/com.aspose.css/outputoutcome/"
 ---
 ## OutputOutcome enum

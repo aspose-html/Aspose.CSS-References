@@ -3,7 +3,7 @@ title: "ResourceKind Enum"
 second_title: "Aspose.CSS for Java API Reference"
 description: "What a resource is for."
 type: "docs"
-weight: 410
+weight: 420
 url: "/java/com.aspose.css/resourcekind/"
 ---
 ## ResourceKind enum

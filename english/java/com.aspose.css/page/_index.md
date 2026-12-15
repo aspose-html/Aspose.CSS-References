@@ -3,7 +3,7 @@ title: "Page Class"
 second_title: "Aspose.CSS for Java API Reference"
 description: "An immutable page: a sheet size and margins. Either may be null (unspecified)."
 type: "docs"
-weight: 320
+weight: 330
 url: "/java/com.aspose.css/page/"
 ---
 ## Page class

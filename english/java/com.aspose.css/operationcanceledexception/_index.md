@@ -3,7 +3,7 @@ title: "OperationCanceledException Class"
 second_title: "Aspose.CSS for Java API Reference"
 description: "An operation was cancelled (.NET's System.OperationCanceledException). The base of ConversionCanceledException: catch it to take every cancellation the API reports."
 type: "docs"
-weight: 290
+weight: 300
 url: "/java/com.aspose.css/operationcanceledexception/"
 ---
 ## OperationCanceledException class

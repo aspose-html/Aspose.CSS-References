@@ -3,7 +3,7 @@ title: "PaginationMode Enum"
 second_title: "Aspose.CSS for Java API Reference"
 description: "How print output is split into pages."
 type: "docs"
-weight: 350
+weight: 360
 url: "/java/com.aspose.css/paginationmode/"
 ---
 ## PaginationMode enum

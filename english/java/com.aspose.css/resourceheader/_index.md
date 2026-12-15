@@ -3,7 +3,7 @@ title: "ResourceHeader Class"
 second_title: "Aspose.CSS for Java API Reference"
 description: "A request header sent only to its exact origin."
 type: "docs"
-weight: 400
+weight: 410
 url: "/java/com.aspose.css/resourceheader/"
 ---
 ## ResourceHeader class

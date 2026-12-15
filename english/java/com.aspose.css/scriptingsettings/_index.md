@@ -3,7 +3,7 @@ title: "ScriptingSettings Class"
 second_title: "Aspose.CSS for Java API Reference"
 description: "Script settings. Scripts run only when getEnabled() is set; the default runs none."
 type: "docs"
-weight: 470
+weight: 480
 url: "/java/com.aspose.css/scriptingsettings/"
 ---
 ## ScriptingSettings class

@@ -3,7 +3,7 @@ title: "ResourceFailure Class"
 second_title: "Aspose.CSS for Java API Reference"
 description: "One failed or denied resource."
 type: "docs"
-weight: 390
+weight: 400
 url: "/java/com.aspose.css/resourcefailure/"
 ---
 ## ResourceFailure class

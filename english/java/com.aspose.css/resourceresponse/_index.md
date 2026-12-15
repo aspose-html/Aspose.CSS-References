@@ -3,7 +3,7 @@ title: "ResourceResponse Class"
 second_title: "Aspose.CSS for Java API Reference"
 description: "One hop's answer: a body with a status and media type, or a redirect."
 type: "docs"
-weight: 430
+weight: 440
 url: "/java/com.aspose.css/resourceresponse/"
 ---
 ## ResourceResponse class

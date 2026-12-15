@@ -3,7 +3,7 @@ title: "PageInfo Class"
 second_title: "Aspose.CSS for Java API Reference"
 description: "One page written."
 type: "docs"
-weight: 330
+weight: 340
 url: "/java/com.aspose.css/pageinfo/"
 ---
 ## PageInfo class

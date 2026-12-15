@@ -18,7 +18,7 @@ public static LicenseState getState()
 
 ### Return Value
 
-[LicenseState](../../licensestate/): [LicenseState.LICENSED](../../licensestate/#licensed) when the accepted licence verifies now, else [LicenseState.EVALUATION](../../licensestate/#evaluation).
+[LicenseState](../../licensestate/): [LicenseState.LICENSED](../../licensestate/#licensed) when the accepted licence verifies now, or else the metered keys set with [Metered.setMeteredKey(String, String)](../../metered/setmeteredkey/#setmeteredkey_string_string) hold a paid subscription for this product now; else [LicenseState.EVALUATION](../../licensestate/#evaluation).
 
 ### See Also
 

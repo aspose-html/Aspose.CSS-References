@@ -3,7 +3,7 @@ title: "PdfSaveOptions Class"
 second_title: "Aspose.CSS for Java API Reference"
 description: "PDF output. Media type defaults to Print."
 type: "docs"
-weight: 370
+weight: 380
 url: "/java/com.aspose.css/pdfsaveoptions/"
 ---
 ## PdfSaveOptions class

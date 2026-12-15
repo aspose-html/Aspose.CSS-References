@@ -3,7 +3,7 @@ title: "Size Class"
 second_title: "Aspose.CSS for Java API Reference"
 description: "An immutable page sheet size."
 type: "docs"
-weight: 480
+weight: 490
 url: "/java/com.aspose.css/size/"
 ---
 ## Size class

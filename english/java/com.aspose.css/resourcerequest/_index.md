@@ -3,7 +3,7 @@ title: "ResourceRequest Class"
 second_title: "Aspose.CSS for Java API Reference"
 description: "One resource request handed to IResourceLoader."
 type: "docs"
-weight: 420
+weight: 430
 url: "/java/com.aspose.css/resourcerequest/"
 ---
 ## ResourceRequest class

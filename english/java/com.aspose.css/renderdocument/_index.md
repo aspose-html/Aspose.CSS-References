@@ -3,7 +3,7 @@ title: "RenderDocument Class"
 second_title: "Aspose.CSS for Java API Reference"
 description: "A document loaded once and saved any number of times, each save with its own media and page options. Saves use the configuration captured at load(HtmlSource, Configuration); a save whose options carry a configuration is rejected. Saves are serialised per document."
 type: "docs"
-weight: 380
+weight: 390
 url: "/java/com.aspose.css/renderdocument/"
 ---
 ## RenderDocument class

@@ -3,7 +3,7 @@ title: "ResourceSettings Class"
 second_title: "Aspose.CSS for Java API Reference"
 description: "Resource policy: network, a caller loader, allowed origins and file roots, headers."
 type: "docs"
-weight: 440
+weight: 450
 url: "/java/com.aspose.css/resourcesettings/"
 ---
 ## ResourceSettings class

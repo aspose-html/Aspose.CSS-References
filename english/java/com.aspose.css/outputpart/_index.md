@@ -3,7 +3,7 @@ title: "OutputPart Class"
 second_title: "Aspose.CSS for Java API Reference"
 description: "One output part: the whole PDF, the one image, or one page image."
 type: "docs"
-weight: 310
+weight: 320
 url: "/java/com.aspose.css/outputpart/"
 ---
 ## OutputPart class

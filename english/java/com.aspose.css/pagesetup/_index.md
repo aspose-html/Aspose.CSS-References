@@ -3,7 +3,7 @@ title: "PageSetup Class"
 second_title: "Aspose.CSS for Java API Reference"
 description: "API page geometry. Fallback paper is A4 portrait with zero margins. Side-specific pages override getAnyPage(); getFirstPage() wins on page one; the first page is a right page."
 type: "docs"
-weight: 340
+weight: 350
 url: "/java/com.aspose.css/pagesetup/"
 ---
 ## PageSetup class

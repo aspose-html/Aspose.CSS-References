@@ -3,7 +3,7 @@ title: "SaveOptions Class"
 second_title: "Aspose.CSS for Java API Reference"
 description: "The options every output takes. Closed: use PdfSaveOptions or ImageSaveOptions."
 type: "docs"
-weight: 460
+weight: 470
 url: "/java/com.aspose.css/saveoptions/"
 ---
 ## SaveOptions class

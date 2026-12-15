@@ -3,7 +3,7 @@ title: "ResourceSummary Class"
 second_title: "Aspose.CSS for Java API Reference"
 description: "Resource outcomes. Missing (Failed) and blocked (Denied) stay distinct."
 type: "docs"
-weight: 450
+weight: 460
 url: "/java/com.aspose.css/resourcesummary/"
 ---
 ## ResourceSummary class

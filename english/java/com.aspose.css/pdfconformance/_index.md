@@ -3,7 +3,7 @@ title: "PdfConformance Enum"
 second_title: "Aspose.CSS for Java API Reference"
 description: "The PDF profile asked for."
 type: "docs"
-weight: 360
+weight: 370
 url: "/java/com.aspose.css/pdfconformance/"
 ---
 ## PdfConformance enum

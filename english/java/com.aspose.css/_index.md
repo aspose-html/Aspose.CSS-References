@@ -29,6 +29,7 @@ url: "/java/com.aspose.css/"
 | [Length](length/) | An immutable absolute length. 96 CSS px = 72 pt = 25.4 mm. |
 | [License](license/) | Applies a licence in the Aspose licence file format to this process. Without one the library runs in evaluation mode: full output, a per-process document cap, size ceilings and a metadata mark (see [EvaluationLimitException](evaluationlimitexception/)). A licence can also be given by the ASPOSE\_CSS\_LICENSE environment variable, a path or the base64 of the file. |
 | [Margin](margin/) | Immutable page margins. |
+| [Metered](metered/) | Applies a metered licence to this process: the public and private keys of a metered subscription, authenticated with the Aspose licensing service, make the library run without the evaluation limits and mark, as a licence file applied with [License](license/) does. The licence file is checked first; a metered key is used beside it. Nothing of the metered licensing runs, and no network request is sent, until [setMeteredKey(String, String)](metered/setmeteredkey/#setmeteredkey_string_string) is called. |
 | [OperationCanceledException](operationcanceledexception/) | An operation was cancelled (.NET's System.OperationCanceledException). The base of `ConversionCanceledException`: catch it to take every cancellation the API reports. |
 | [OutputPart](outputpart/) | One output part: the whole PDF, the one image, or one page image. |
 | [Page](page/) | An immutable page: a sheet size and margins. Either may be null (unspecified). |
